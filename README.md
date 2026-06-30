@@ -2,23 +2,23 @@
 
 # Hi 👋, I'm Pendela Phanindra Rao
 
-Passionate Computer Science Student | AI Enthusiast | Robotics | Problem Solver 🚀
+Passionate Computer Science Student | AI Enthusiast | System Design | Problem Solver 🚀
 
 </div>
 
-## 🌸 About Me
+## 🚀 About Me
 
 <div align="left">
 
 <img src="https://res.cloudinary.com/dryruskd6/image/upload/v1782839954/ChatGPT_Image_Jun_30_2026_10_41_28_PM_jtw6ua.png" width="220" align="right" alt="Profile Cartoon" style="border-radius: 10px; margin-left: 15px;"/>
 
-Hey there! I'm Pendela Phanindra Rao, a passionate **Computer Science student** who loves exploring how technology can make ideas come alive.  
-I'm deeply interested in **Artificial Intelligence**, **Robotics**, and **Computer Vision (OpenCV)** — fields that truly excite my curiosity and creativity.  
+Hey there! I'm Pendela Phanindra Rao, a passionate **Computer Science student** who loves exploring how technology can transform innovative ideas into impactful real-world solutions.  
+I'm deeply interested in **Artificial Intelligence**, **System Design**, and **Scalable Full-Stack Development**—fields that inspire my curiosity, innovation, and creativity.  
 
-💻 I enjoy building **web applications** using **React, JavaScript, and Python**  
-🤖 Currently exploring **AI, Robotics, and OpenCV projects**  
-🌱 I believe in learning by doing — experimenting, failing, and improving every day  
-💬 Love sharing knowledge, collaborating on projects, and connecting with tech-minded people  
+💻 I enjoy building full-stack web applications using **React, JavaScript, Python, Node.js, and MongoDB**  
+🚀 Passionate about transforming **innovative ideas** into impactful software solutions
+🌱 I believe in learning by doing—experimenting, building innovative solutions, and continuously improving every day  
+💬 Love sharing knowledge, collaborating on impactful projects, and connecting with tech-minded people  
 ✍️ Find my thoughts and updates on [LinkedIn](https://www.linkedin.com/in/phanindracodex)  
 📫 Reach me anytime at pendelaphanindra@gmail.com
 
@@ -36,12 +36,19 @@ I'm deeply interested in **Artificial Intelligence**, **Robotics**, and **Comput
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black"/>
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
   <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white"/>
   <img src="https://img.shields.io/badge/DSA-FFA500?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white"/>
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Project%20Management-6db33f?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white"/>
+  <img src="https://img.shields.io/badge/System_Design-0A66C2?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white"/>
 </p>
 
 ---
