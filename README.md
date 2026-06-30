@@ -15,12 +15,14 @@ Passionate Computer Science Student | AI Enthusiast | System Design | Problem So
 Hey there! I'm Pendela Phanindra Rao, a passionate **Computer Science student** who loves exploring how technology can transform innovative ideas into impactful real-world solutions.  
 I'm deeply interested in **Artificial Intelligence**, **System Design**, and **Scalable Full-Stack Development**—fields that inspire my curiosity, innovation, and creativity.  
 
-💻 I enjoy building full-stack web applications using **React, JavaScript, Python, Node.js, and MongoDB**  
-🚀 Passionate about transforming **innovative ideas** into impactful software solutions
-🌱 I believe in learning by doing—experimenting, building innovative solutions, and continuously improving every day  
-💬 Love sharing knowledge, collaborating on impactful projects, and connecting with tech-minded people  
-✍️ Find my thoughts and updates on [LinkedIn](https://www.linkedin.com/in/phanindracodex)  
-📫 Reach me anytime at pendelaphanindra@gmail.com
+
+💻 I enjoy building full-stack web applications using <b>React, JavaScript, Python, Node.js, and MongoDB</b><br>
+🚀 Passionate about transforming <b>innovative ideas</b> into impactful software solutions<br>
+🌱 I believe in learning by doing—experimenting, building innovative solutions, and continuously improving<br>
+💬 Love sharing knowledge, collaborating on impactful projects, and connecting with tech-minded people<br>
+✍️ Find my thoughts and updates on <a href="https://www.linkedin.com/in/phanindracodex">LinkedIn</a><br>
+📫 Reach me anytime at <a href="mailto:pendelaphanindra@gmail.com">pendelaphanindra@gmail.com</a>
+
 
 </div>
 
