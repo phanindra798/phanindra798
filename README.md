@@ -10,7 +10,7 @@ Passionate Computer Science Student | AI Enthusiast | Robotics | Problem Solver 
 
 <div align="left">
 
-<img src="assets/download.png" width="220" align="right" alt="Profile Cartoon" style="border-radius: 10px; margin-left: 15px;"/>
+<img src="https://res.cloudinary.com/dryruskd6/image/upload/v1782839954/ChatGPT_Image_Jun_30_2026_10_41_28_PM_jtw6ua.png" width="220" align="right" alt="Profile Cartoon" style="border-radius: 10px; margin-left: 15px;"/>
 
 Hey there! I'm Pendela Phanindra Rao, a passionate **Computer Science student** who loves exploring how technology can make ideas come alive.  
 I'm deeply interested in **Artificial Intelligence**, **Robotics**, and **Computer Vision (OpenCV)** — fields that truly excite my curiosity and creativity.  
@@ -19,8 +19,8 @@ I'm deeply interested in **Artificial Intelligence**, **Robotics**, and **Comput
 🤖 Currently exploring **AI, Robotics, and OpenCV projects**  
 🌱 I believe in learning by doing — experimenting, failing, and improving every day  
 💬 Love sharing knowledge, collaborating on projects, and connecting with tech-minded people  
-✍️ Find my thoughts and updates on [LinkedIn](#)  
-📫 Reach me anytime at your.email@example.com
+✍️ Find my thoughts and updates on [LinkedIn](https://www.linkedin.com/in/phanindracodex)  
+📫 Reach me anytime at pendelaphanindra@gmail.com
 
 </div>
 
@@ -49,7 +49,7 @@ I'm deeply interested in **Artificial Intelligence**, **Robotics**, and **Comput
 ## 🌐 Let's Connect!
 
 <div align="center">
-  <a href="#" target="_blank" title="LinkedIn">
+  <a href="https://www.linkedin.com/in/phanindracodex" target="_blank" title="LinkedIn">
     <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linkedin/linkedin-original.svg" width="40" height="40" alt="LinkedIn"/>
   </a>
  
