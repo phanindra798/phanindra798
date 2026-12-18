@@ -31,9 +31,9 @@ I build backend systems that stay correct when things go wrong: crashed workers,
 
 An AI support agent that takes real actions in a CRM, built so it can't claim something happened when it didn't.
 
-- **Verify before claiming:** a runtime output guard replaces any reply the system can't prove. False "done" replies went from **12% to 0%** for a model that over-claims.
+- **Verify before claiming:** a runtime output guard replaces any reply the system can't prove. False "done" replies went from **9% to 0%** for a model that over-claims.
 - **Exactly one effect, even under crashes:** idempotency keys, a transactional outbox and an idempotent Kafka consumer. CI kills the worker mid-flight and checks there's still exactly one task.
-- **Safe when the model is fooled:** **0 unsafe writes across 1,575 evaluation runs**, including a deliberately gullible model that follows instructions hidden in the data.
+- **Safe when the model is fooled:** **0 unsafe writes across 2,190 evaluation runs**, including a deliberately gullible model that follows instructions hidden in the data.
 - **Fast under load:** batching the outbox relay cut end-to-end lag p50 from **3.9 s to 0.16 s** with every invariant intact.
 
 `Java 21` `Spring Boot` `Kafka` `PostgreSQL + pgvector` `Python` `LangGraph` `FastAPI` `OpenTelemetry` `Prometheus` `Docker Compose` `GitHub Actions`
@@ -67,7 +67,9 @@ Connects shippers with truck drivers and owners for full, shared and discounted 
 | **Apache Log4j 2** | [Limit JUL mutator warnings and identify callers](https://github.com/apache/logging-log4j2/pull/4465) |
 | **Apache Commons Lang** | [Correct hexadecimal output examples in `Conversion` Javadoc](https://github.com/apache/commons-lang/pull/1844) |
 | **txtai** | [Add generic MCP tool](https://github.com/neuml/txtai/pull/1759) |
+| **txtai** | [Add support for Model2Vec `SparseStaticModel`](https://github.com/neuml/txtai/pull/1825) |
 | **PySAD** | [Add a normal-only `generate_stream` test](https://github.com/selimfirat/pysad/pull/1066) |
+| **repowise** | [Extract Scala defs without a parameter list](https://github.com/repowise-dev/repowise/pull/6016) |
 
 ---
 
